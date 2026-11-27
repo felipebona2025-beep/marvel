@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Marvel: Rankings e Tabelas</title>
+    <!-- Favicon personalizado -->
+    <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+    <!-- Folha de estilos principal compartilhada -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação Compartilhado -->
+    <header id="topo-site">
+        <div class="logo-container">
+            <h1>MARVEL DOOMSDAY <span class="marca-registrada">&reg;</span></h1>
+            <p>Rankings e comparativos técnicos do Multiverso</p>
+        </div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+                <li><a href="series.html">Séries</a></li>
+                <li><a href="rankings.html">Rankings</a></li>
+                <li><a href="sobre.html">Sobre &amp; Glossário</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <h2>Rankings e Dados do Multiverso</h2>
+        <p>Confira as listas dos melhores conteúdos para maratonar e os comparativos técnicos de cada produção. As notas são a <em>avaliação do portal</em>, de 0 a 10.</p>
+
+        <!-- Menu vertical: links para partes desta mesma página -->
+        <nav class="menu-vertical">
+            <h3>Nesta página</h3>
+            <ul>
+                <li><a href="#ranking-filmes">Top 5 Filmes</a></li>
+                <li><a href="#ranking-series">Top 5 Séries</a></li>
+                <li><a href="#tabela-filmes">Tabela 1: Filmes</a></li>
+                <li><a href="#tabela-series">Tabela 2: Séries</a></li>
+                <li><a href="#tabela-ameacas">Tabela 3: Ameaças Multiversais</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+
+        <!-- Lista ordenada invertida (reversed): contagem regressiva -->
+        <section id="ranking-filmes">
+            <h3>Top 5 Filmes (Contagem Regressiva)</h3>
+            <ol reversed class="lista-ranking">
+                <li>Pantera Negra: Wakanda Para Sempre</li>
+                <li>Doutor Estranho no Multiverso da Loucura</li>
+                <li>Deadpool &amp; Wolverine</li>
+                <li>Homem-Aranha: Sem Volta Para Casa</li>
+                <li>Vingadores: Ultimato</li>
+            </ol>
+        </section>
+
+        <!-- Lista ordenada comum -->
+        <section id="ranking-series">
+            <h3>Top 5 Séries</h3>
+            <ol class="lista-ranking">
+                <li>Loki</li>
+                <li>WandaVision</li>
+                <li>Agatha Desde Sempre</li>
+                <li>What If...?</li>
+                <li>Invasão Secreta</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Tabela 1: imagens e links nas células, linhas zebradas, border-collapse -->
+        <section id="tabela-filmes">
+            <h3>Tabela 1: Duração, Ano, Gênero e Avaliação dos Filmes</h3>
+            <table>
+                <caption>Filmes essenciais para Doomsday</caption>
+                <thead>
+                    <tr>
+                        <th>Pôster</th>
+                        <th>Filme</th>
+                        <th>Ano</th>
+                        <th>Duração</th>
+                        <th>Gênero</th>
+                        <th>Nota</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="filmes.html#ultimato"><img src="imagens/ultimato.jpg" alt="Pôster de Vingadores: Ultimato" class="img-tabela"></a></td>
+                        <td class="celula-titulo"><a href="filmes.html#ultimato">Vingadores: Ultimato</a></td>
+                        <td>2019</td>
+                        <td class="celula-numero">181 min</td>
+                        <td>Ação e Aventura</td>
+                        <td class="nota-alta">9.4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="filmes.html#homem-aranha"><img src="imagens/homemaranhasemvolta.jpg" alt="Pôster de Homem-Aranha: Sem Volta Para Casa" class="img-tabela"></a></td>
+                        <td class="celula-titulo"><a href="filmes.html#homem-aranha">Homem-Aranha: Sem Volta Para Casa</a></td>
+                        <td>2021</td>
+                        <td class="celula-numero">148 min</td>
+                        <td>Comédia de Ação</td>
+                        <td class="nota-alta">9.1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="filmes.html#deadpool"><img src="imagens/deadpool.jpg" alt="Pôster de Deadpool &amp; Wolverine" class="img-tabela"></a></td>
+                        <td class="celula-titulo"><a href="filmes.html#deadpool">Deadpool &amp; Wolverine</a></td>
+                        <td>2024</td>
+                        <td class="celula-numero">128 min</td>
+                        <td>Comédia de Ação</td>
+                        <td>8.9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="filmes.html#doutor-estranho"><img src="imagens/doutorestranho.jpg" alt="Pôster de Doutor Estranho no Multiverso da Loucura" class="img-tabela"></a></td>
+                        <td class="celula-titulo"><a href="filmes.html#doutor-estranho">Doutor Estranho no Multiverso da Loucura</a></td>
+                        <td>2022</td>
+                        <td class="celula-numero">126 min</td>
+                        <td>Fantasia e Terror</td>
+                        <td>8.5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="filmes.html#wakanda"><img src="imagens/pantera.jpg" alt="Pôster de Pantera Negra: Wakanda Para Sempre" class="img-tabela"></a></td>
+                        <td class="celula-titulo"><a href="filmes.html#wakanda">Pantera Negra: Wakanda Para Sempre</a></td>
+                        <td>2022</td>
+                        <td class="celula-numero">161 min</td>
+                        <td>Ação e Aventura</td>
+                        <td>8.2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Tabela 2: bordas separadas (border-spacing) -->
+        <section id="tabela-series">
+            <h3>Tabela 2: Comparativo das Séries</h3>
+            <table class="tabela-separada">
+                <caption>Séries do Disney+ ligadas ao multiverso</caption>
+                <thead>
+                    <tr>
+                        <th>Série</th>
+                        <th>Ano</th>
+                        <th>Temporadas</th>
+                        <th>Episódios</th>
+                        <th>Gênero</th>
+                        <th>Nota</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="celula-titulo"><a href="series.html#loki">Loki</a></td>
+                        <td>2021-2023</td>
+                        <td class="celula-numero">2</td>
+                        <td class="celula-numero">12</td>
+                        <td>Ficção Científica</td>
+                        <td class="nota-alta">9.2</td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo"><a href="series.html#wandavision">WandaVision</a></td>
+                        <td>2021</td>
+                        <td class="celula-numero">1</td>
+                        <td class="celula-numero">9</td>
+                        <td>Fantasia e Terror</td>
+                        <td>8.8</td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo"><a href="series.html#agatha">Agatha Desde Sempre</a></td>
+                        <td>2024</td>
+                        <td class="celula-numero">1</td>
+                        <td class="celula-numero">9</td>
+                        <td>Fantasia e Terror</td>
+                        <td>8.3</td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo"><a href="series.html#whatif">What If...?</a></td>
+                        <td>2021-2024</td>
+                        <td class="celula-numero">3</td>
+                        <td class="celula-numero">26</td>
+                        <td>Ficção Científica</td>
+                        <td>8.0</td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo"><a href="series.html#secretinvasion">Invasão Secreta</a></td>
+                        <td>2023</td>
+                        <td class="celula-numero">1</td>
+                        <td class="celula-numero">6</td>
+                        <td>Ação e Espionagem</td>
+                        <td>6.9</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Tabela 3 (maior complexidade): rowspan, colspan, links, classes, alinhamentos e zebra -->
+        <section id="tabela-ameacas">
+            <h3>Tabela 3: Ameaças Multiversais</h3>
+            <table>
+                <caption>Nível de perigo das ameaças rumo a Doomsday</caption>
+                <thead>
+                    <tr>
+                        <th rowspan="2">Categoria</th>
+                        <th colspan="2">Nível de Perigo / Impacto</th>
+                        <th rowspan="2">Onde aparece</th>
+                        <th rowspan="2">Status no Multiverso</th>
+                    </tr>
+                    <tr>
+                        <th>Local</th>
+                        <th>Global / Cósmico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="celula-titulo">Variantes</td>
+                        <td class="perigo-baixo">Baixo</td>
+                        <td class="perigo-alto">Moderado</td>
+                        <td><a href="series.html#loki">Loki</a></td>
+                        <td>Monitorado pela <abbr title="Autoridade de Variância Temporal">AVT</abbr></td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo celula-topo" rowspan="2">Incursões</td>
+                        <td class="perigo-alto">Alto</td>
+                        <td class="perigo-critico">Colapso total de realidades</td>
+                        <td><a href="filmes.html#doutor-estranho">Doutor Estranho 2</a></td>
+                        <td rowspan="2">Iminente para Doomsday</td>
+                    </tr>
+                    <tr>
+                        <td class="perigo-alto">Alto</td>
+                        <td class="perigo-critico">Fusão de universos</td>
+                        <td><a href="filmes.html#deadpool">Deadpool &amp; Wolverine</a></td>
+                    </tr>
+                    <tr>
+                        <td class="celula-titulo">Entidades Cósmicas</td>
+                        <td class="perigo-critico">Crítico</td>
+                        <td class="perigo-critico">Incalculável</td>
+                        <td><a href="series.html#whatif">What If...?</a></td>
+                        <td>Desconhecido</td>
+                    </tr>
+                    <tr>
+                        <td colspan="5" class="nota-tabela">Classificação elaborada pelo portal com base nos acontecimentos das obras citadas.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Rodapé com identificação do aluno -->
+    <footer>
+        <p>&copy; 2026 Portal Marvel Doomsday. Todos os direitos reservados.</p>
+        <p>Desenvolvido por: <strong>Luis Felipe</strong></p>
+        <p><a href="#topo-site">Voltar ao topo</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,402 @@
+/* =====================================================================
+   PORTAL MARVEL DOOMSDAY - TEMA ALTERNATIVO (estilos-alternativos.css)
+   Estilo "revista em quadrinhos": fundo claro, azul e amarelo.
+   Formata a MESMA estrutura HTML do tema principal.
+   Para testar: troque href="estilos.css" por
+   href="estilos-alternativos.css" em uma página.
+
+   Paleta:
+     - Papel ........ #fdf6e3
+     - Azul ......... #0b3d91
+     - Vermelho ..... #c0392b
+     - Amarelo ...... gold
+     - Texto ........ #222222
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700;900&display=swap');
+
+/* =====================================================================
+   1. SELETORES DE TAGS
+   ===================================================================== */
+
+body {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    background-color: #fdf6e3;
+    color: #222222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+}
+
+h1, h2, h3 {
+    font-family: 'Bangers', Impact, sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    color: #0b3d91;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 400;
+    color: gold;
+}
+
+h2 {
+    font-size: 2.2rem;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: #c0392b;
+}
+
+p {
+    font-size: 1rem;
+    text-align: left;
+}
+
+strong {
+    color: #0b3d91;
+}
+
+em {
+    color: #c0392b;
+}
+
+hr {
+    border: 0;
+    height: 4px;
+    background: linear-gradient(to right, #0b3d91, gold, #c0392b);
+    margin: 30px 0;
+}
+
+abbr {
+    text-decoration: none;
+    border-bottom: 1px dotted #0b3d91;
+}
+
+pre {
+    background-color: white;
+    color: #0b3d91;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 15px;
+    border: 3px solid #222222;
+    width: 80%;
+    margin: 20px auto;
+}
+
+footer p {
+    text-align: center;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* =====================================================================
+   2. CABEÇALHO E MENUS
+   ===================================================================== */
+
+#topo-site {
+    background-color: #0b3d91;
+}
+
+.logo-container {
+    text-align: center;
+    background-color: rgb(11, 61, 145);
+    background-image: url("imagens/fundo-cabecalho.png");
+    background-repeat: repeat-x;
+    background-position: center center;
+    background-attachment: scroll;
+    padding: 40px 15px;
+    border-bottom: 6px solid gold;
+}
+
+.logo-container p {
+    text-align: center;
+    color: white;
+    font-weight: 700;
+}
+
+.marca-registrada {
+    font-size: 1.2rem;
+    vertical-align: super;
+}
+
+.menu-navegacao {
+    background-color: gold;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 3px solid #222222;
+}
+
+.menu-navegacao ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-navegacao li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.menu-navegacao a {
+    font-size: 16px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.menu-vertical {
+    background-color: white;
+    border: 3px solid #222222;
+    width: 60%;
+    margin: 20px auto;
+    padding: 10px 20px;
+}
+
+.menu-vertical h3 {
+    text-align: left;
+    font-size: 1.3rem;
+}
+
+.menu-vertical ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu-vertical li {
+    margin: 6px 0;
+}
+
+/* Sublista dentro do menu vertical: recuo para mostrar o aninhamento */
+.menu-vertical ul ul {
+    padding-left: 20px;
+}
+
+/* =====================================================================
+   3. SEÇÕES E TEXTOS ESPECIAIS
+   ===================================================================== */
+
+#destaque-principal {
+    padding: 20px;
+    background-color: white;
+    border: 3px solid #222222;
+}
+
+.destaque-autor {
+    color: #c0392b;
+    font-style: italic;
+}
+
+.aviso-spoiler {
+    color: #c0392b;
+    font-weight: 900;
+    text-align: center;
+}
+
+/* =====================================================================
+   4. IMAGENS (mesmos tamanhos do tema principal)
+   ===================================================================== */
+
+.imagem-destaque {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #222222;
+}
+
+.img-sobre {
+    width: 60%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #222222;
+}
+
+.img-filme,
+.img-link {
+    width: 250px;
+    height: 375px;
+    border: 5px solid #222222;
+}
+
+.img-filme {
+    display: block;
+    margin: 15px auto;
+}
+
+.img-link {
+    margin: 10px;
+}
+
+.img-link:hover {
+    border-color: gold;
+}
+
+.galeria-destaques {
+    text-align: center;
+}
+
+.img-tabela {
+    width: 60px;
+    height: 90px;
+    border: 2px solid #222222;
+    vertical-align: middle;
+}
+
+/* =====================================================================
+   5. LISTAS
+   ===================================================================== */
+
+.lista-marcada {
+    list-style-image: url("imagens/marcador.svg");
+}
+
+.ficha-tecnica {
+    list-style-type: circle;
+    width: 80%;
+    margin: 10px auto;
+}
+
+.lista-generos {
+    list-style-type: square;
+}
+
+.lista-generos ul {
+    list-style-type: disc;
+}
+
+.lista-generos ul ul {
+    list-style-type: circle;
+}
+
+.lista-ranking {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0b3d91;
+}
+
+/* =====================================================================
+   6. LINKS
+   ===================================================================== */
+
+a:link {
+    color: #0b3d91;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #6a1b9a;
+}
+
+a:hover {
+    color: #c0392b;
+    text-decoration: none;
+}
+
+a:active {
+    color: orange;
+}
+
+a:focus {
+    outline: 2px solid gold;
+}
+
+.link-externo {
+    font-style: italic;
+}
+
+/* =====================================================================
+   7. TABELAS
+   ===================================================================== */
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    color: #222222;
+}
+
+caption {
+    font-family: 'Bangers', Impact, sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #c0392b;
+}
+
+th, td {
+    border: 2px solid #222222;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #0b3d91;
+    color: gold;
+    text-transform: uppercase;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff3c4;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #ffe57f;
+}
+
+.tabela-separada {
+    border-collapse: separate;
+    border-spacing: 6px;
+}
+
+.celula-titulo {
+    text-align: left;
+    font-weight: 700;
+}
+
+.celula-numero {
+    text-align: right;
+}
+
+.celula-topo {
+    vertical-align: top;
+}
+
+.nota-alta {
+    color: #c0392b;
+    font-weight: 900;
+}
+
+.perigo-baixo {
+    color: green;
+}
+
+.perigo-alto {
+    color: #d35400;
+    font-weight: 700;
+}
+
+.perigo-critico {
+    background-color: #c0392b;
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.nota-tabela {
+    text-align: left;
+    font-style: italic;
+    font-size: 0.9rem;
+}

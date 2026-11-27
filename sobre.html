@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Marvel: Sobre &amp; Glossário</title>
+    <!-- Favicon personalizado -->
+    <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+    <!-- Folha de estilos principal compartilhada -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação Compartilhado -->
+    <header id="topo-site">
+        <div class="logo-container">
+            <h1>MARVEL DOOMSDAY <span class="marca-registrada">&reg;</span></h1>
+            <p>Sobre o projeto, glossário cinematográfico e referências</p>
+        </div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+                <li><a href="series.html">Séries</a></li>
+                <li><a href="rankings.html">Rankings</a></li>
+                <li><a href="sobre.html">Sobre &amp; Glossário</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <h2>Sobre &amp; Glossário</h2>
+
+        <!-- Menu vertical: links para partes desta mesma página -->
+        <nav class="menu-vertical">
+            <h3>Nesta página</h3>
+            <ul>
+                <li><a href="#sobre-projeto">Sobre o projeto</a></li>
+                <li><a href="#glossario">Glossário cinematográfico</a></li>
+                <li><a href="#estrutura">Estrutura dos arquivos</a></li>
+                <li><a href="#referencias">Referências</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+
+        <!-- Sobre o projeto -->
+        <section id="sobre-projeto">
+            <h3>Sobre o Projeto</h3>
+            <p>O <strong>Portal Marvel Doomsday</strong> é um site temático sobre o <abbr title="Universo Cinematográfico Marvel">MCU</abbr>, criado como Trabalho Final da disciplina de IAW do IFPI. O objetivo é reunir, em um só lugar, os filmes e as séries que preparam o público para <em>Vingadores: Doomsday</em>.</p>
+            <p>O site foi desenvolvido <u>somente com HTML e CSS</u>, sem JavaScript ou frameworks.</p>
+            <img src="imagens/herois.jpg" alt="Heróis da Marvel reunidos em imagem promocional" class="img-sobre">
+        </section>
+
+        <hr>
+
+        <!-- Glossário: lista não ordenada com marcador em imagem (list-style-image) -->
+        <section id="glossario">
+            <h3>Glossário Cinematográfico</h3>
+            <ul class="lista-marcada">
+                <li><strong>Multiverso:</strong> conjunto de universos paralelos que existem ao mesmo tempo, cada um com sua própria versão dos personagens.</li>
+                <li><strong>Variante:</strong> versão alternativa de um personagem vinda de outra linha do tempo ou universo.</li>
+                <li><strong>Incursão:</strong> colisão entre dois universos que pode destruir ambos.</li>
+                <li><strong>Linha do Tempo Sagrada:</strong> sequência de eventos protegida pela <abbr title="Autoridade de Variância Temporal">AVT</abbr> na série Loki.</li>
+                <li><strong>Cena pós-créditos:</strong> cena exibida depois dos créditos finais, geralmente com pistas do próximo filme.</li>
+                <li><strong>Spin-off:</strong> produção derivada que aprofunda um personagem secundário de outra obra.</li>
+                <li><strong>Crossover:</strong> encontro de personagens de franquias ou universos diferentes na mesma história.</li>
+                <li><strong>Easter egg:</strong> referência escondida em uma cena para os fãs mais atentos.</li>
+                <li><strong>Antologia:</strong> série em que cada episódio conta uma história independente, como What If...?</li>
+                <li><strong><abbr title="Computer-Generated Imagery">CGI</abbr>:</strong> imagens geradas por computador usadas nos efeitos visuais.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Texto pré-formatado: estrutura de pastas do projeto -->
+        <section id="estrutura">
+            <h3>Estrutura dos Arquivos</h3>
+            <p>Organização das pastas e arquivos do site:</p>
+<pre>
+filmes/
+    index.html
+    filmes.html
+    series.html
+    rankings.html
+    sobre.html
+    estilos.css
+    estilos-alternativos.css
+    README.md
+    imagens/
+</pre>
+        </section>
+
+        <hr>
+
+        <!-- Referências com links externos (abrem em nova aba) -->
+        <section id="referencias">
+            <h3>Referências</h3>
+            <ul class="lista-marcada">
+                <li><a href="https://www.marvel.com" target="_blank" rel="noopener noreferrer" class="link-externo">Marvel.com</a> - site oficial da Marvel (filmes e séries).</li>
+                <li><a href="https://www.disneyplus.com" target="_blank" rel="noopener noreferrer" class="link-externo">Disney+</a> - plataforma onde as séries são exibidas.</li>
+                <li><a href="https://www.imdb.com" target="_blank" rel="noopener noreferrer" class="link-externo">IMDb</a> - fichas técnicas, duração e elenco.</li>
+                <li><a href="https://pt.wikipedia.org/wiki/Universo_Cinematográfico_Marvel" target="_blank" rel="noopener noreferrer" class="link-externo">Wikipédia: Universo Cinematográfico Marvel</a> - ordem das fases.</li>
+                <li><a href="https://fonts.google.com/specimen/Montserrat" target="_blank" rel="noopener noreferrer" class="link-externo">Google Fonts: Montserrat</a> - fonte utilizada no site.</li>
+            </ul>
+            <p>Imagens: pôsteres e banners de divulgação, de propriedade da Marvel Studios e da Disney, usados apenas para fins educacionais.</p>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Rodapé com identificação do aluno -->
+    <footer>
+        <p>&copy; 2026 Portal Marvel Doomsday. Todos os direitos reservados.</p>
+        <p>Desenvolvido por: <strong>Luis Felipe</strong></p>
+        <p><a href="#topo-site">Voltar ao topo</a></p>
+    </footer>
+
+</body>
+</html>
