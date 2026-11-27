@@ -42,7 +42,6 @@ Site temático sobre o Universo Cinematográfico Marvel (MCU), reunindo os filme
 
 Na primeira versão, a IA usou propriedades de CSS que não foram vistas na disciplina (`aspect-ratio`, `object-fit`, `transform`, `transition`, `box-shadow` e media queries). Ao revisar com o edital, pedi a troca por `width` e `height` fixos na proporção 2:3, como exige o trabalho.
 
-[REVISAR: confira e ajuste estes itens com as suas palavras.]
 
 ## Referências
 
