@@ -50,4 +50,4 @@ Na primeira versão, a IA usou propriedades de CSS que não foram vistas na disc
 - IMDb: https://www.imdb.com
 - Wikipédia - Universo Cinematográfico Marvel: https://pt.wikipedia.org/wiki/Universo_Cinematográfico_Marvel
 - Google Fonts (Montserrat e Bangers): https://fonts.google.com
-- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney. [PREENCHER: https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/]
+- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney. [PREENCHER: https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/
