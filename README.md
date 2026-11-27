@@ -25,7 +25,7 @@ Site temático sobre o Universo Cinematográfico Marvel (MCU), reunindo os filme
 
 ## Link do site publicado
 
-https://github.com/felipebona2025-beep/marvel.git
+https://felipebona2025-beep.github.io/marvel/
 
 ## Uso de inteligência artificial
 
@@ -50,4 +50,4 @@ Na primeira versão, a IA usou propriedades de CSS que não foram vistas na disc
 - IMDb: https://www.imdb.com
 - Wikipédia - Universo Cinematográfico Marvel: https://pt.wikipedia.org/wiki/Universo_Cinematográfico_Marvel
 - Google Fonts (Montserrat e Bangers): https://fonts.google.com
-- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney. https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/
+- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney.
