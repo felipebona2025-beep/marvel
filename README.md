@@ -1,6 +1,7 @@
 # Portal Marvel Doomsday
 
 **Aluno:** Luis Felipe
+
 **Disciplina:** IAW - IFPI - Trabalho Final (Projeto 4: Portal de cinema e séries)
 
 ## Descrição
@@ -24,7 +25,7 @@ Site temático sobre o Universo Cinematográfico Marvel (MCU), reunindo os filme
 
 ## Link do site publicado
 
-[PREENCHER: https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/]
+[PREENCHER: https://github.com/felipebona2025-beep/marvel.git]
 
 ## Uso de inteligência artificial
 
@@ -50,4 +51,4 @@ Na primeira versão, a IA usou propriedades de CSS que não foram vistas na disc
 - IMDb: https://www.imdb.com
 - Wikipédia - Universo Cinematográfico Marvel: https://pt.wikipedia.org/wiki/Universo_Cinematográfico_Marvel
 - Google Fonts (Montserrat e Bangers): https://fonts.google.com
-- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney. [PREENCHER: sites de onde as imagens foram baixadas e quais foram geradas por IA, se houver]
+- Imagens: pôsteres e banners de divulgação da Marvel Studios / Disney. [PREENCHER: https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/, https://www.imdb.com/title/tt9140554/ e etc]
