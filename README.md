@@ -25,7 +25,7 @@ Site temático sobre o Universo Cinematográfico Marvel (MCU), reunindo os filme
 
 ## Link do site publicado
 
-[PREENCHER: https://github.com/felipebona2025-beep/marvel.git]
+[ https://github.com/felipebona2025-beep/marvel.git]
 
 ## Uso de inteligência artificial
 
